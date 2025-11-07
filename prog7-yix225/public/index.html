@@ -1,0 +1,114 @@
+<!doctype html>
+<html class="no-js" lang="">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Crazy Words</title>
+  <link rel="stylesheet" href="css/vendor/bootstrap.min.css">
+  <link rel="stylesheet" href="css/style.css">
+  <meta name="description" content="">
+
+  <meta property="og:title" content="">
+  <meta property="og:type" content="">
+  <meta property="og:url" content="">
+  <meta property="og:image" content="">
+
+  <link rel="icon" href="/favicon.ico" sizes="any">
+  <link rel="icon" href="/icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="icon.png">
+
+  <link rel="manifest" href="site.webmanifest">
+  <meta name="theme-color" content="#fafafa">
+</head>
+
+<body>
+
+  <!-- Your contents -->
+  <!-- <div class="container">
+    <div class="left-panel">
+        <canvas id="fruit-grid" width="400" height="400"></canvas>
+    </div>
+    <div class="right-panel">
+        <div class="leaderboard">
+            <h2>Leaderboard</h2>
+            <table id="leaderboard-table">
+                <thead>
+                    <tr>
+                        <th>Name</th>
+                        <th>Score</th>
+                    </tr>
+                </thead>
+                <tbody>
+                </tbody id = "player-list">
+            </table>
+        </div>
+    <div id="chat-box">
+        <ul id="chat-messages"></ul>
+        <from id="chat-form" onsubmit = "return sendMessage()">
+            <input type="text" id="message-input" placeholder="Type your message...">
+            <input type="submit" value= "Send" id="send-btn"/>
+        </form>
+    </div>
+    <div id="login-box">
+        <form id="login-form" onsubmit = "return login()">
+            <input type="text" id="username-input" placeholder="Enter your username...">
+            <input type="submit" value= "Login" id=" login-button"/>
+
+        </form>
+    </div>
+    </div>
+</div>
+  <script src="js/vendor/jquery.min.js" crossorigin="anonymous"></script>
+  <script src="js/vendor/bootstrap.bundle.min.js" crossorigin="anonymous"></script>
+  <script src="js/script.js"></script>
+</body>
+
+</html> -->
+
+<body>
+  <div class="container">
+    <div class="left-panel">
+      <canvas id="fruit-grid" width="400" height="400"></canvas>
+    </div>
+    <div class="right-panel">
+      <div class="leaderboard">
+        <h2>Leaderboard</h2>
+        <table id="leaderboard-table">
+          <thead>
+            <tr>
+              <th>Name</th>
+              <th>Score</th>
+            </tr>
+          </thead>
+          <tbody id="player-list">
+            <!-- Leaderboard rows will be inserted here dynamically -->
+          </tbody>
+        </table>
+      </div>
+      <div id="chat-box">
+        <ul id="chat-messages"></ul>
+        <form id="chat-form">
+          <input type="text" id="message-input" placeholder="Type your message...">
+          <input type="submit" value="Send" id="send-btn" />
+        </form>
+      </div>
+      <div id="login-box">
+        <form id="login-form">
+          <input type="text" id="username-input" placeholder="Enter your username...">
+          <input type="submit" value="Login" id="login-button" />
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/vendor/jquery.min.js" crossorigin="anonymous"></script>
+  <script src="js/vendor/bootstrap.bundle.min.js" crossorigin="anonymous"></script>
+  <script src="js/script.js"></script>
+  <!-- <script src="js/scriptversion.js"></script> -->
+  <script src="js/app.js"></script>
+  <script src="http://gameserverhost/socket.io/socket.io.js"></script>
+
+</body>
+
+</html>

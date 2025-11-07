@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="styles.css">
+    <audio id="congrats-audio" src="congratulations.mp3"></audio>
+</head>
+<body>
+    <div id="welcome-header">
+        <h1>Welcome to Online Gomoku</h1>
+    </div>
+    <div id="game-container">
+        <div id="game-wrapper">
+            <div id="game-board"></div>
+            <button id="start-game" class="sbutton">Start Game</button>
+        </div>
+        <div id="side-panel">
+            <div id="rules">
+                <h3>Rules of Gomoku</h3>
+                <p>Gomoku, also called Five-in-a-Row, is a two-player game where the goal is to form a line of five stones of your color, either horizontally, vertically, or diagonally. The black player starts, and players take turns placing stones until one achieves the winning pattern or the board fills up.</p>
+            </div>
+            <div id="win-message" style="display: none;">
+                <h2 id="win-text"></h2>
+                <button id="restart-btn" class="rbutton">Restart</button>
+                <div id="confetti-container"></div>
+                <img src="catconfetti.gif" alt="Cat Confetti" id="cat-confetti">
+            </div>
+                    
+        </div>
+    </div>
+    <script src="game.js"></script>
+</body>
+</html>

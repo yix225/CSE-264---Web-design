@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Library dropboxes</title> 
+  <link rel="stylesheet" href="/styles/styles.css"/>
+
+</head>
+
+<body>
+  <h1>Library dropboxes</h1>
+  <div id = "continar"> 
+    <form>
+      <label for="title">Book title:</label>
+      <input type="text" id="title" name="title" required>
+
+      <label for="author">Author:</label>
+      <input type="text" id="authorInput" name="author">
+      
+      <select id="authorDropdown" name="authorDropdown"></select>
+
+      <label for="genre">Genre:</label>
+      <select id="genre" name="genre" required>
+        <option value=" "> </option>
+        <option value="fantasy">Fantasy</option>
+        <option value="horror">Horror</option>
+        <option value="mystery">Mystery</option>
+        <option value="romance">Romance</option>
+        <option value="science fiction">Science fiction</option>
+        <option value="thriller">Thriller</option>
+        <option value="western">Western</option>
+        <option value="Dystopian">Dystopian</option>
+      </select>
+
+      <label for="publisher">Publisher:</label>
+      <input type="text" id="publisherInput" name="publisher">
+
+      <select id="publisherDropdown" name="publisherDropdown"></select>
+      <label for="year">Year:</label>
+      <input type="number" id="year" name="year" required>
+
+      <label>Type of book: </label>
+      <input type = "checkbox" id="hardcover" name="type" value="hardcover">
+      <label for="hardcover">Hardcover</label>
+
+      <input type = "checkbox" id="paperback" name="type" value="paperback">
+      <label for="paperback">Paperback</label>
+
+      <input type = "checkbox" id="ebook" name="type" value="ebook">
+      <label for="ebook">Ebook</label>
+
+      <input type = "checkbox" id="audio" name="type" value="audio">
+      <label for="audio">Audio</label>
+
+      <button type= "button" id = "add">Add</button>
+      <button type= "button" id = "list">List</button>
+    </form>
+  <div id="output">
+  <!--Output form-->
+    <table border="solid" width="500">
+      <thead>
+        <tr>
+          <th>Book List</th>
+        </tr>
+      </thead>
+      <tbody id="result"></tbody>
+    </table>
+  </div>
+        
+
+<script src="https://code.jquery.com/jquery-3.7.1.js" crossorigin="anonymous"></script>  
+<script src="/scripts/script.js"></script>  
+</body>
+</html>

@@ -1,0 +1,67 @@
+:root{
+    --color1: #f5f5f5;
+    --color2: #e0e0e0;
+    --color3: #b0bec5;
+    --color4: #78909c;
+    --color5: #546e7a;
+    --color6: #000000;
+    --color7: #263238;
+
+    --color8: #ffffff;
+}
+body{
+    margin: 0;
+    font-family: Arial, sans-serif;
+    padding: 0;
+    background-color: var(--color1);
+}
+#container{
+    position:absolute;
+    top:50%;
+    left:50%;
+    transform:translate(-50%,-50%);
+    background-color: var(--color1);
+}
+
+.table{
+    border-collapse: collapse;
+    width: 100%;
+    margin: 20px 0;
+}
+th,td{
+    border: 1px solid var(--color3);
+    padding: 8px;
+    text-align: center;
+}
+th{
+    background-color: var(--color6);
+    color: var(--color8);
+
+}
+.btn a{
+    text-decoration: none;
+    color: var(--color8);
+    padding: 10px 20px;
+    background-color: var(--color6);
+    border-radius: 5px;
+    margin: 10px;
+}
+.btn{
+    cursor:pointer;
+}
+.title{
+    font-size: 30px;
+    font-weight: bold;
+    margin: 20px 0;
+    background-color: var(--color6);
+    color: var(--color8);
+}
+.days th{
+    background-color: var(--color7);
+    color: var(--color8);
+}
+.current-day{
+    font-weight: bold;
+    background-color: var(--color4);
+    color: var(--color8);
+}

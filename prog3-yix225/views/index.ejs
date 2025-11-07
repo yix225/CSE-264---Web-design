@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang ="en">
+  <head>
+    <meta charset="utf-8">
+    <title>Calendar</title> 
+    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    <link rel="stylesheet" href="../styles/styles.css"/>
+  </head>
+<body>
+  <div id="container">
+    <table>
+      <thead>
+        <tr>
+          <th class="btn"><a id="backyear" href="/backyear">&lt;&lt;</a></th>
+          <th class="btn"><a id="backmonth" href="/backmonth">&lt;</a></th>
+          <th class="title" colspan="3"><%= month %> <%= year %></th>
+          <!-- month/year string goes here-->
+          <th class="btn"><a id="forwardmonth" href="/forwardmonth">&gt;</a></th>
+          <th class="btn"><a id="forwardyear" href="/forwardyear">&gt;&gt;</a></th>
+          <!-- <a href="/calendar?month=<%= targetMonth %>&year=<%= targetYear %>">Calendar</a> -->
+          <a href="/calendar/month=<%= month %>&year=<%= year %>">Calendar</a>
+      </tr>
+        <tr class="days" colspan="7"><th>SU</th><th>MO</th><th>TU</th><th>WE</th><th>TH</th><th>FR</th><th>SA</th></tr>
+      </thead>
+      <tbody>
+        <!-- Calendar rows and cell go here -->
+       <%- calendar %></td>
+      </tbody>
+
+    </table>
+  </div>
+  <!-- <script src ="https://code.jquery.com/jquery-3.3.1.min.js" crossorigin="anonymous"></script> -->
+  <script src="../scripts/script.js"></script>
+</body>
+</html>
